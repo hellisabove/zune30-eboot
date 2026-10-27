@@ -1,0 +1,34 @@
+# Ghidra project database (180+ MB local cache)
+decomp/
+
+# Extracted Windows CE modules & system files (DMCA / copyright protection)
+sysroot/
+
+# Raw firmware binaries
+firmware/*.bin
+
+# Build artifacts & caches
+build/
+bin/
+obj/
+*.o
+*.a
+*.exe
+*.dll
+*.pdb
+*.suo
+*.ncb
+*.user
+__pycache__/
+*.pyc
+
+# OS & editor metadata
+.DS_Store
+Thumbs.db
+*Zone.Identifier*
+*.swp
+*.swo
+*~
+*.un~
+a.out
+
