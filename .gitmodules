@@ -1,0 +1,3 @@
+[submodule "vendor/zuneslayer"]
+	path = vendor/zuneslayer
+	url = https://github.com/CUB3D/zuneslayer

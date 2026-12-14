@@ -1,0 +1,6 @@
+/* Zune 30 (Keel) target sources.  Merge into
+ * firmware/target/arm/imx31/SOURCES under #ifdef ZUNE30. */
+system-zune30.c
+iomuxc-zune30.c
+gpio-zune30.c
+ccm-zune30.c
